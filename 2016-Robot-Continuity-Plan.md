@@ -2,7 +2,9 @@ Tasks for the 2016 Robot
 
 Students and mentors need to provide Adam with their github accounts so that they can be added to the list of developers for the 2016 robot.  EVERYONE has READ access to this wiki and the 2016 robot code, it's just easier for everyone organizationally that way and our code isn't going to provide another team a competitive advantage since it's for our robot configuration.  If we do end up with something secret we can always create a repository for just that code.
 
-Whenever a new mechanical component becomes available the programming team will drop everything to get it working.  
+RESOLVED:  Whenever a new mechanical component becomes available the programming team will drop everything to get it working.  
+RESOLVED:  Programming team will use Java as the "goto" language but will attempt to parallel in C++ with help from mentors with C++ experience.
+RESOLVED:  Programming team prefers simplicity of AXIS cameras and would like to proceed with AXIS cameras.
 
 * LIDAR - Radu and Keith are doing R&D on the LIDAR sensor.  The understanding is that a working knowledge of the LIDAR sensor API will be delivered as soon as it is understood.  
 ** I2C bus to read distance accurately and display on java dashboard  
@@ -20,4 +22,9 @@ Whenever a new mechanical component becomes available the programming team will 
 *** Read directly on rio in C++ robot, note that Java APIs don't work so not necessarily expecting great things from C++ either but other teams report success.  STUDENT TASK:  Find source code from SPAM or other team working in C++ to read the image from the camera.  Zach has some understanding on how to do this in Java, should be similar in C++   
 *** Note that there ARE limitations on ports available so if we use X-Server for a remote desktop shell we need to make sure it listens on an available port.  See [this article](http://www.freesoft.org/CIE/Topics/113.htm) on x-windows.  
 
+Mentor Tasks  
+* Elias is working on RoboRealm.  Meeting Wed. night will be devoted to getting everyone acquainted with git, reviewing RoboRealm from prior year and looking over Elias' findings.  
+* Radu is working on processing images on the roboRIO.  One of the pieces that he's working with is X-Windows.  If X-Windows requires a remote connection we have to be mindful of ports that may need to be opened/used at competition.
+* Keith / Radu working on using LIDAR over I2C to do ranging and squaring off algorithms
+* Adideran will be working to provide continuity and bridge the gap between the C++ and Java languages
 

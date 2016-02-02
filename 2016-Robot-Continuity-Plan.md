@@ -1,5 +1,7 @@
 Tasks for the 2016 Robot  
 
+Students and mentors need to provide Adam with their github accounts so that they can be added to the list of developers for the 2016 robot.  EVERYONE has READ access to this wiki and the 2016 robot code, it's just easier for everyone organizationally that way and our code isn't going to provide another team a competitive advantage since it's for our robot configuration.  If we do end up with something secret we can always create a repository for just that code.
+
 Whenever a new mechanical component becomes available the programming team will drop everything to get it working.  
 
 * LIDAR - Radu and Keith are doing R&D on the LIDAR sensor.  The understanding is that a working knowledge of the LIDAR sensor API will be delivered as soon as it is understood.

@@ -30,8 +30,9 @@ Mentor Tasks
 * Adideran will be working to provide continuity and bridge the gap between the C++ and Java languages.  
 ** 3932 board has FluffyUnicorn code on it.  This code should be able to drive the new prototype robot.  
 ** TODO:  
-*** Add the ball manipulator PWM based motor controller (Victor) using the RobotBuilder
-*** Add a command for the ball manipulator to set the motor speed (stop, slow, fast)
-*** Add a command for the ball manipulator to set the direction (forward, reverse)
-*** Add buttons to a joystick to control speed and direction
+*** Add the ball manipulator PWM based motor controller (Victor) using the RobotBuilder.  
+*** Add a command for the ball manipulator to set the motor speed (stop, slow, fast).  
+*** Add a command for the ball manipulator to set the direction (forward, reverse).  
+*** Add buttons to a joystick to control speed and direction.  
+*** Extra Credit:  set up an operator joystick to use trigger and throttle to provide variable speed control for the shooter.  The trigger should have to be held in order to spin the motor so the robot is neutral when it goes from enabled to disabled.
 

@@ -49,3 +49,5 @@ Normally, the Gradle tasks are launched from the command line. To reduce context
 ## More Information
 
 For more information about Gradle tasks, look at the [Gradle Tasks](https://github.com/dirty-mechanics-3932/2016Robot/wiki/Gradle-Tasks) page.
+
+At this point, you are ready to begin making changes. Make sure to checkout the [Git Overview](https://github.com/dirty-mechanics-3932/2016Robot/wiki/Git-Overview) to gain an understanding of how to effectively make changes.

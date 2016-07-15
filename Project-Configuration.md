@@ -45,3 +45,7 @@ Normally, the Gradle tasks are launched from the command line. To reduce context
 5. Click `Apply` and `Close`.
 
     ![Apply Gradle Run Configuration](https://raw.github.com/dirty-mechanics-3932/2016Robot/wiki/img/apply.png)
+
+## More Information
+
+For more information about Gradle tasks, look at the [Gradle Tasks](https://github.com/dirty-mechanics-3932/2016Robot/wiki/Gradle-Tasks) page.

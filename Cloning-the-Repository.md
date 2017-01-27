@@ -1,6 +1,6 @@
 ### Prerequisites
 1. An **[Atlassian](https://id.atlassian.com/login?application=mac&continue=https://my.atlassian.com)** account.
-2. A **[Github](https://github.com/)**.
+2. A **[Github](https://github.com/)** account.
 
 ***
 

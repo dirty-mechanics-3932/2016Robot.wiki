@@ -4,7 +4,7 @@
     ![Eclipse IDE for Java Developers](https://raw.github.com/dirty-mechanics-3932/2016Robot/wiki/img/installing-eclipse/eclipse_for_devs.png)
 
 3. Download Lombok from [Project Lombok](https://projectlombok.org/download.html)
-4. Run the `lombok.jar`. Most likely, the installer will not find the eclipse installation. Click the ``Specify location...` button and set the directory to the installation directory of Eclipse from step 2.
+4. Run the `lombok.jar`. Most likely, the installer will not find the eclipse installation. Click the `Specify location...` button and set the directory to the installation directory of Eclipse from step 2.
 
     ![Specify Eclipse Location](https://raw.github.com/dirty-mechanics-3932/2016Robot/wiki/img/installing-eclipse/specify_location.png)
 
